@@ -67,6 +67,13 @@ export const myApps: Array<MyApp> = [
 		url: new URL("https://u83-blog.pages.dev/"),
 		explanation: "ブログです",
 	},
+	{
+		id: 6,
+		category: categoryVariation.game,
+		name: "絵文字ローグ",
+		url: new URL("https://emoji-rogue-497.pages.dev/demo/"),
+		explanation: "絵文字で描画するローグライク。本家Rogue 5.4のルールを、見た目と操作感だけ現代化して移植しています。ブラウザデモで遊べます。",
+	},
 ];
 
 export const serviceAccounts: Array<ServiceAccount> = [
